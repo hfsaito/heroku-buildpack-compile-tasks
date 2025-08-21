@@ -20,5 +20,5 @@ then
 else
     cd $BUILD_DIR
     echo $RAILS_ENV
-    bundle exec rake -t $COMPILE_TASKS 2>&1
+    BUNDLE_GEMFILE='gemfiles/rails_3.gemfile' bundle exec rake -t $COMPILE_TASKS 2>&1
 fi
